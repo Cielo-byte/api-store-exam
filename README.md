@@ -1,16 +1,78 @@
-# React + Vite
+# FakeStore Catalog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React y Vite que consume datos desde Fake Store API para mostrar un catálogo de productos. Permite buscar productos en tiempo real, visualizar información detallada y navegar entre diferentes vistas mediante React Router.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tecnologías utilizadas
 
-## React Compiler
+- React
+- Vite
+- React Router DOM
+- JavaScript (ES6+)
+- Tailwind CSS
+- Fetch API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Página de bienvenida.
+- Consumo de datos desde una API REST.
+- Listado dinámico de productos.
+- Búsqueda de productos por nombre.
+- Vista de detalle de producto.
+- Navegación SPA mediante React Router.
+- Diseño responsive con Tailwind CSS.
+
+## API utilizada para este proyecto
+
+Fake Store API:
+
+https://fakestoreapi.com/
+
+Endpoint principal:
+
+```http
+GET https://fakestoreapi.com/products
+```
+
+## 📂 Estructura del proyecto
+
+```text
+src
+├── assets/
+├── components/
+│   └── ProductoCard.jsx
+├── layout/
+│   └── Layout.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── Productos.jsx
+│   └── ProductoDetail.jsx
+├── router/
+│   └── index.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Interfaces principales
+
+### - Home
+
+  Pantalla de bienvenida con acceso al catálogo de productos.
+
+### - Productos
+
+Obtiene los productos desde Fake Store API y permite filtrarlos mediante una barra de búsqueda.
+
+### - Detalle de Producto
+
+Muestra la información completa del producto seleccionado.
+
+
+
+```text
+http://localhost:5173
+```
